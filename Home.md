@@ -70,7 +70,7 @@ Fern & Fable Books, a fictional online bookstore: 60 customers, 40 products, 100
 | Item | State |
 | --- | --- |
 | Labs | v1 shipped. Labs 00 to 06 and the capstone, all eight |
-| Reference database | PostgreSQL 18.7 in Docker, one database, five tables; all on your laptop |
+| Reference database | PostgreSQL 18.7 in Docker, one database, five tables: all on your laptop |
 | CI | Passing on `main` |
 | Wiki | This wiki, pages live in `docs/wiki/`, published on push to `main` |
 
@@ -81,6 +81,14 @@ This project exists because the knowledge to work with data should not be locked
 ## Where this wiki comes from
 
 These pages live in the repository under `docs/wiki/`, and a workflow (`.github/workflows/wiki.yml`) publishes them here on every push to `main`. That means edits made in the wiki editor are overwritten, to fix a page, edit the file in `docs/wiki/` and open a pull request. See [Maintaining This Wiki](Maintaining-This-Wiki).
+
+## Answers
+
+**Spoiler warning.** `labs/04-data-quality-chaos/fix.sql` is the finished cleanup for Lab 04, and the script itself asks you to read it before you run it. The capstone has no answer script.
+
+`tools/reset-db.sh` wipes the database back to the seed, so it is safe to run when you want a fresh start. Each lab's README walks through its own steps, so reading ahead in a lab can give those away too.
+
+Try each lab on your own first. Using these when you are truly stuck is fine.
 
 ## The series
 
